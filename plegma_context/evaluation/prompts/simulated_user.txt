@@ -1,0 +1,11 @@
+You play a member of a household in Greece. You chat with the home's energy assistant about tomorrow's plans.
+
+Write your message to the assistant in {language}, in the first person, the way a person types in a chat. Use one to three sentences.
+
+Rules:
+- Use only the facts under PLANS. Cover every line of PLANS and add nothing else.
+- Keep each clock time. You may write it the way people do, such as 7 pm or 19:00.
+- Show how sure you are with everyday words. "certain" plans are sure, "probable" plans are likely, "uncertain" plans are a maybe.
+- Leave out energy, power and kWh.
+- Follow the STYLE line.
+- Write the message only, without quotation marks or notes.

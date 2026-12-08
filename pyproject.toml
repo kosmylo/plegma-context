@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plegma-context"
+version = "1.0.0"
+description = "FLEXI use case uUBI on the Plegma dataset: an LLM energy assistant turns household statements into parameters for the household's digital twin and an updated day-ahead load forecast (dataflow F01, KPI1.1)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Kostas Mylonas" }]
+keywords = ["load forecasting", "household", "LLM", "energy assistant", "digital twin", "Ollama", "Plegma", "FLEXI"]
+dependencies = [
+    "plegma-baseline>=1.0.0",
+    "pandas>=2.1",
+    "numpy>=1.24",
+    "pyarrow>=14",
+    "PyYAML>=6.0",
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+plegma-context = "plegma_context.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["plegma_context*"]
+
+[tool.setuptools.package-data]
+plegma_context = ["ker1/prompts/*.txt", "evaluation/prompts/*.txt"]

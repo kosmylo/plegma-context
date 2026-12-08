@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments and keys
+.venv/
+.env
+
+# Data, the digital shadow, model runs and the LLM cache stay local
+/data/
+/runs/

@@ -1,0 +1,7 @@
+# plegma-baseline comes from its own repository: pip install -e ../plegma-baseline
+pandas>=2.1
+numpy>=1.24
+pyarrow>=14
+PyYAML>=6.0
+requests>=2.31
+python-dotenv>=1.0
